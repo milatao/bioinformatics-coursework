@@ -1,2 +1,8 @@
-# bioinformatics-coursework
-A collection of coursework and small projects in bioinformatics, computational biology and protein analysis.
+# Bioinformatics Coursework
+
+Selected coursework from the course *Databases and Computational Tools in Biochemical Research* at the University of Chemistry and Technology Prague.
+
+## Projects
+
+- [DIABLO/SMAC phosphorylation-site prediction](./diablo-smac-phosphorylation/)
+- [PANK3 structural modelling](./pank3-structure-modelling/)
