@@ -1,0 +1,110 @@
+CLUSTAL O(1.2.4) multiple sequence alignment
+
+
+Magallana_gigas_calmodulin                ---ATGACGGAGCAGATAATTACCTTGACAGACGAACAAATAGCAGAGTTTAAAGAGGCC
+Mytilus_galloprovincialis_calmodulin      ATGAACGCAGACCAGGTGATAGCATTAACAGAAGAACAAGTAGCAGAATTTAAAGAAGCA
+Mya_arenaria_calmodulin                   ------------ATGGCTGACCAGCTGAATGAAGAACAAATTGCCGAGTTCAAGGAGGCG
+Mercenaria_mercenaria_calmodulin          ------------ATGGCTGACCAACTCACAGAAGAACAAATTGCTGAATTCAAAGAGGCT
+Ylistrum_balloti_calmodulin               ------------ATGGCAGATCAACTAACAGAAGAACAAATAGCAGAATTCAAAGAAGCT
+Mizuhopecten_yessoensis_calmodulin        ------------ATGGCAGATCAACTAACAGAAGAACAAATAGCAGAATTCAAGGAAGCT
+Pecten_maximus_calmodulin                 ------------ATGGCAGATCAACTAACAGAAGAACAAATAGCAGAATTCAAAGAAGCT
+Mytilus_edulis_calmodulin                 ------------ATGGCTGATCAGCTTACAGAAGAACAAATCGCAGAATTTAAGGAAGCT
+Crassostrea_virginica_calmodulin          ------------ATGGCAGATCAATTGACAGAAGAACAGATTGCAGAATTCAAGGAGGCT
+Saccostrea_cucullata_calmodulin           ------------ATGGCAGATCAGCTAACAGAAGAACAAATTGCAGAATTCAAAGAGGCT
+                                                        *          * *  ** *****  * ** ** ** ** ** ** 
+
+Magallana_gigas_calmodulin                TTCTCGTTATTTGACAAAGATGGCGACGGGACCATCACGACCAGCGAACTCGGAACTGTC
+Mytilus_galloprovincialis_calmodulin      TTCTCGTTATTTGATAAAGATGGCGACGGAACCATCACGACAAGTGAACTGGGCACAGTC
+Mya_arenaria_calmodulin                   TTCAGTTTGTTTGACAAGGACGGAGATGGAACCATTACCACCAAGGAACTGGGAACCGTT
+Mercenaria_mercenaria_calmodulin          TTCAGCCTGTTTGACAAAGATGGTGATGGTACTATCACAACAAAGGAATTGGGTACCGTG
+Ylistrum_balloti_calmodulin               TTCAGCTTGTTTGATAAAGACGGAGATGGTACCATCACAACGAAAGAGTTGGGAACAGTA
+Mizuhopecten_yessoensis_calmodulin        TTCAGTCTGTTTGACAAGGATGGAGATGGTACCATCACAACAAAAGAGTTGGGAACAGTG
+Pecten_maximus_calmodulin                 TTCAGCTTGTTTGACAAGGATGGAGATGGTACCATCACAACAAAAGAATTGGGAACAGTC
+Mytilus_edulis_calmodulin                 TTCAGCTTGTTCGATAAAGATGGTGATGGAACCATTACCACTAAAGAACTTGGTACAGTT
+Crassostrea_virginica_calmodulin          TTCAGTCTTTTTGACAAGGATGGAGATGGAACCATTACTACTAAAGAACTCGGCACAGTC
+Saccostrea_cucullata_calmodulin           TTCAGTCTTTTTGATAAAGATGGTGATGGAACCATTACAACGAAAGAACTGGGCACAGTG
+                                          ***    * ** ** ** ** ** ** ** ** ** ** ** *  **  * ** ** ** 
+
+Magallana_gigas_calmodulin                ATGCGCAGTCTGGGTCAAAATCCGACGGAAGCCGAGCTACAGGACATGATAAACGAAGTG
+Mytilus_galloprovincialis_calmodulin      ATGCGCTCTCTAGGTCAAAATCCAACGGAAGCGGAACTTCAAGATATGATTAATGAAGTA
+Mya_arenaria_calmodulin                   ATGAGGTCCCTGGGACAGAACCCGACCGAGGCCGAGTTACAGGACATGATCAACGAAGTG
+Mercenaria_mercenaria_calmodulin          ATGAGATCTCTAGGACAGAACCCAACAGAGGCCGAGCTTCAAGACATGATCAATGAAGTT
+Ylistrum_balloti_calmodulin               ATGAGGTCTCTAGGCCAAAACCCAACAGAAGCTGAACTGCAGGACATGATCAACGAGGTT
+Mizuhopecten_yessoensis_calmodulin        ATGAGGTCACTAGGACAGAACCCAACAGAAGCTGAGTTACAGGACATGATCAACGAGGTT
+Pecten_maximus_calmodulin                 ATGAGGTCTCTAGGCCAAAACCCAACAGAAGCTGAATTGCAAGACATGATCAATGAAGTT
+Mytilus_edulis_calmodulin                 ATGAGGTCCTTGGGACAGAATCCAACCGAAGCTGAACTCCAAGATATGATCAATGAAGTT
+Crassostrea_virginica_calmodulin          ATGAGATCATTAGGACAGAATCCCACTGAGGCAGAACTACAGGACATGATCAACGAAGTG
+Saccostrea_cucullata_calmodulin           ATGAGGTCACTGGGTCAGAATCCCACAGAGGCAGAACTTCAGGACATGATCAATGAAGTA
+                                          *** *     * ** ** ** ** ** ** ** **  * ** ** ***** ** ** ** 
+
+Magallana_gigas_calmodulin                GACGCTGATGGCAATGGTACGATAGACTTCGAGGAGTTCCTTTTAATGATGGCCAGAAAA
+Mytilus_galloprovincialis_calmodulin      GATGCTGACGGTAATGGAACAATCGATTTTGAAGAATTTTTGCTTATGATGGCAAGGAAA
+Mya_arenaria_calmodulin                   GACGCTGACGGCAATGGCACGATCGACTTCCCTGAGTTCCTGACGATGATGGCGCGTAAG
+Mercenaria_mercenaria_calmodulin          GACGCTGATGGAAATGGAACGATAGACTTTCCAGAATTTTTGACAATGATGGCAAGAAAA
+Ylistrum_balloti_calmodulin               GATGCAGATGGCAACGGCACGATAGACTTCCCAGAATTCCTGACCATGATGGCACGGAAA
+Mizuhopecten_yessoensis_calmodulin        GATGCTGATGGAAACGGCACAATTGACTTCCCAGAATTCCTCACAATGATGGCACGGAAA
+Pecten_maximus_calmodulin                 GATGCTGATGGAAACGGCACAATAGACTTCCCAGAATTCCTCACAATGATGGCACGGAAA
+Mytilus_edulis_calmodulin                 GATGCTGATGGCAATGGAACAATAGACTTTCCAGAGTTTTTGACAATGATGGCCAGAAAA
+Crassostrea_virginica_calmodulin          GATGCTGATGGAAATGGAACTATCGACTTCCCCGAGTTTTTAACCATGATGGCAAGGAAG
+Saccostrea_cucullata_calmodulin           GATGCTGATGGAAATGGAACAATAGACTTCCCAGAGTTTTTGACAATGATGGCAAGAAAG
+                                          ** ** ** ** ** ** ** ** ** **    ** **  *    ********  * ** 
+
+Magallana_gigas_calmodulin                ATGAAAGACACAGATAGTGAGGAGGAACTTCGGGAGGCTTTCCGAGTGTTCGATAAAGAC
+Mytilus_galloprovincialis_calmodulin      ATGAAAGACACTGATAGTGAAGAAGAACTTCGAGAGGCATTCAGAGTTTTCGATAAAGAT
+Mya_arenaria_calmodulin                   ATGAAGGATACGGATAGTGAGGAGGAGATCAAGGAGGCCTTCCGGGTCTTTGATAAAGAC
+Mercenaria_mercenaria_calmodulin          ATGAAAGACACTGATTCAGAAGAAGAAATTAAAGAAGCATTCCGCGTATTTGATAAAGAC
+Ylistrum_balloti_calmodulin               ATGAAGGATACTGACAGTGAAGAAGAAATCCGTGAGGCATTCCGTGTATTTGATAAAGAT
+Mizuhopecten_yessoensis_calmodulin        ATGAAGGATACTGACAGTGAAGAAGAAATCCGTGAAGCATTCCGTGTATTTGATAAAGAC
+Pecten_maximus_calmodulin                 ATGAAGGACACCGACAGTGAAGAAGAAATCCGTGAGGCATTCCGTGTATTTGATAAAGAT
+Mytilus_edulis_calmodulin                 ATGAAGGACACAGACAGTGAAGAAGAAATCAGGGAAGCATTCCGTGTGTTTGACAAAGAT
+Crassostrea_virginica_calmodulin          ATGAAGGATACAGACAGTGAGGAAGAAATTCGAGAAGCATTCCGAGTATTTGACAAAGAT
+Saccostrea_cucullata_calmodulin           ATGAAAGATACTGACAGTGAGGAAGAAATTCGAGAAGCATTCCGAGTATTTGACAAAGAT
+                                          ***** ** ** **    ** ** **  *    ** ** *** * ** ** ** ***** 
+
+Magallana_gigas_calmodulin                GGTAACGGTTTTATCAGTGCAGCCGAACTCCGCCATGTCATGACCAATTTAGGGGAAAAG
+Mytilus_galloprovincialis_calmodulin      GGGAATGGATTTATAAGTGCGGCAGAGTTAAGGCATGTAATGACAAATTTAGGTGAAAAA
+Mya_arenaria_calmodulin                   GGCAATGGGTTTATCAGTGCAGCGGAGTTACGTCACGTGATGACGAACCTCGGGGAGAAA
+Mercenaria_mercenaria_calmodulin          GGTAATGGTTTTATAAGTGCGGCTGAACTGCGCCATGTAATGACAAATCTCGGTGAGAAA
+Ylistrum_balloti_calmodulin               GGAAATGGCTTTATCAGTGCAGCTGAATTACGACACGTTATGACAAATCTAGGAGAAAAA
+Mizuhopecten_yessoensis_calmodulin        GGTAATGGCTTTATCAGTGCAGCCGAGTTACGACACGTAATGACAAATTTAGGAGAAAAA
+Pecten_maximus_calmodulin                 GGCAATGGCTTTATCAGTGCAGCTGAATTACGACACGTAATGACAAATTTAGGAGAAAAA
+Mytilus_edulis_calmodulin                 GGCAATGGTTTCATTAGTGCAGCAGAATTGAGACATGTAATGACAAATTTGGGTGAAAAA
+Crassostrea_virginica_calmodulin          GGCAATGGATTTATCAGTGCAGCTGAATTAAGGCATGTAATGACAAACTTGGGAGAAAAA
+Saccostrea_cucullata_calmodulin           GGCAATGGGTTTATTAGTGCAGCTGAATTAAGGCATGTGATGACAAACTTGGGAGAGAAG
+                                          ** ** ** ** ** ***** ** **  *  * ** ** ***** **  * ** ** ** 
+
+Magallana_gigas_calmodulin                TTGACAGATGAAGAAGTGGATGAAATGATTCGAGAGGCCGATCTCGACGGTGACGGCATG
+Mytilus_galloprovincialis_calmodulin      TTAACGGACGAAGAAGTAGATGAAATGATAAAAGAAGCAGATTTGGATGGTGATGGATTA
+Mya_arenaria_calmodulin                   CTGACGGACGAGGAGGTGGACGAGATGATCCGGGAAGCGGACATAGACGGGGACGGTCAA
+Mercenaria_mercenaria_calmodulin          CTTACAGACGAAGAGGTTGACGAGATGATTAGAGAAGCCGACATTGATGGTGACGGACAA
+Ylistrum_balloti_calmodulin               CTAACAGATGAGGAAGTGGATGAAATGATCCGAGAGGCTGACATCGATGGTGATGGACAA
+Mizuhopecten_yessoensis_calmodulin        CTAACAGATGAGGAAGTTGATGAAATGATCCGAGAGGCTGACATTGATGGTGATGGACAA
+Pecten_maximus_calmodulin                 CTAACAGACGAGGAAGTTGATGAAATGATCCGGGAAGCTGACATTGATGGTGATGGACAA
+Mytilus_edulis_calmodulin                 TTAACAGATGAAGAAGTAGATGAAATGATTCGTGAAGCAGATATAGATGGTGATGGACAA
+Crassostrea_virginica_calmodulin          CTTACAGATGAAGAGGTAGATGAAATGATCAGAGAAGCTGATATAGATGGTGATGGTCAA
+Saccostrea_cucullata_calmodulin           CTCACAGATGAGGAGGTGGACGAAATGATCCGAGAAGCAGACATAGATGGTGATGGTCAA
+                                           * ** ** ** ** ** ** ** *****    ** ** **  * ** ** ** **    
+
+Magallana_gigas_calmodulin                GTGAACTATGAAGATTTCAGGACGTATGCTTCCGAATTCGTTACGATGATGACGGCTAAA
+Mytilus_galloprovincialis_calmodulin      GTTAACTATGAAGATTTTATGGGATATGCAAGATTAATTCTTTCTCGAAAGACAAAAAGA
+Mya_arenaria_calmodulin                   GTGAATTATGAGGAATTTGTCAAGATGATGGCGAACCACTGA------------------
+Mercenaria_mercenaria_calmodulin          GTTAATTACGAAGAATTTGTGAAAATGATGACCTCAAAGTAG------------------
+Ylistrum_balloti_calmodulin               GTGAATTACGAAGAGTTTGTGACGATGATGACCTCAAAGTAA------------------
+Mizuhopecten_yessoensis_calmodulin        GTCAATTATGAAGAGTTTGTGACGATGATGACCTCAAAGTAA------------------
+Pecten_maximus_calmodulin                 GTCAATTATGAAGAGTTTGTGACAATGATGACCTCAAAGTAA------------------
+Mytilus_edulis_calmodulin                 GTTAATTATGAAGAGTTCGTAACGATGATGACCTCGAAGTAA------------------
+Crassostrea_virginica_calmodulin          GTCAACTATGAAGAATTTGTGGCTATGATGACATCAAAGTAG------------------
+Saccostrea_cucullata_calmodulin           GTTAATTATGAAGAATTTGTTACGATGATGACTTCAAAGTGA------------------
+                                          ** ** ** ** ** **                                           
+
+Magallana_gigas_calmodulin                TAG
+Mytilus_galloprovincialis_calmodulin      TGA
+Mya_arenaria_calmodulin                   ---
+Mercenaria_mercenaria_calmodulin          ---
+Ylistrum_balloti_calmodulin               ---
+Mizuhopecten_yessoensis_calmodulin        ---
+Pecten_maximus_calmodulin                 ---
+Mytilus_edulis_calmodulin                 ---
+Crassostrea_virginica_calmodulin          ---
+Saccostrea_cucullata_calmodulin           ---
+                                             
